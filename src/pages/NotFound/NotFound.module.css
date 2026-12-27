@@ -1,0 +1,30 @@
+.page {
+    display: grid;
+    min-height: 55vh;
+    place-content: center;
+    justify-items: center;
+    padding: 32px 20px;
+    text-align: center;
+}
+
+.code {
+    margin: 0;
+    color: #d94c7d;
+    font-size: 72px;
+    font-weight: 700;
+}
+
+.page h1 {
+    margin: 8px 0;
+    color: #442633;
+}
+
+.page p:not(.code) {
+    color: #806d76;
+}
+
+.page a {
+    margin-top: 12px;
+    color: #a92058;
+    font-weight: 600;
+}

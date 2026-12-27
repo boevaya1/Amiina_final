@@ -1,0 +1,42 @@
+.page {
+    width: min(520px, 92%);
+    margin: 0 auto;
+    padding: 48px 0;
+}
+
+.card {
+    padding: 28px;
+    border: 1px solid #f1dfe5;
+    border-radius: 16px;
+    background: #fff;
+}
+
+.eyebrow {
+    color: #b92760;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+}
+
+.card h1 {
+    color: #442633;
+}
+
+.card h2,
+.card p {
+    color: #654b56;
+}
+
+.card button {
+    margin-top: 14px;
+    padding: 12px 18px;
+    border: 0;
+    border-radius: 22px;
+    background: #d94c7d;
+    color: #fff;
+    cursor: pointer;
+}
+
+.error {
+    color: #a32042;
+}

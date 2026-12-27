@@ -1,0 +1,93 @@
+.page {
+    width: min(1120px, 92%);
+    margin: 0 auto;
+    padding: 38px 0;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #f8e5eb;
+}
+
+.copy {
+    padding: clamp(24px, 5vw, 64px);
+}
+
+.eyebrow {
+    color: #b92760;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+}
+
+.copy h1 {
+    max-width: 520px;
+    color: #442633;
+    font-size: clamp(34px, 5vw, 56px);
+    line-height: 1.08;
+}
+
+.copy > p:not(.eyebrow) {
+    color: #705c65;
+    line-height: 1.6;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 14px 22px;
+    border-radius: 24px;
+    background: #d94c7d;
+    color: #fff;
+    font-weight: 600;
+}
+
+.image {
+    width: 100%;
+    height: 100%;
+    min-height: 360px;
+    object-fit: cover;
+}
+
+.categories {
+    padding: 38px 0 12px;
+}
+
+.categories h2 {
+    color: #442633;
+}
+
+.categoryList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+}
+
+.category {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px;
+    border: 1px solid #f1dfe5;
+    border-radius: 12px;
+    background: #fff;
+    color: #654b56;
+}
+
+.category span {
+    color: #b92760;
+}
+
+@media (max-width: 700px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .image {
+        min-height: 240px;
+        max-height: 300px;
+    }
+}

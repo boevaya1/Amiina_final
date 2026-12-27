@@ -1,0 +1,62 @@
+.page {
+    width: min(460px, 92%);
+    margin: 0 auto;
+    padding: 48px 0;
+}
+
+.card {
+    display: grid;
+    gap: 12px;
+    padding: 28px;
+    border: 1px solid #f1dfe5;
+    border-radius: 16px;
+    background: #fff;
+}
+
+.eyebrow {
+    margin: 0;
+    color: #b92760;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+}
+
+.card h1,
+.card p {
+    margin: 4px 0;
+    color: #442633;
+}
+
+.card label {
+    margin-top: 8px;
+    color: #654b56;
+    font-size: 14px;
+}
+
+.card input {
+    padding: 12px;
+    border: 1px solid #e8cbd5;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.card button {
+    margin-top: 12px;
+    padding: 13px;
+    border: 0;
+    border-radius: 22px;
+    background: #d94c7d;
+    color: white;
+    font: inherit;
+    cursor: pointer;
+}
+
+.card button:disabled {
+    opacity: 0.65;
+}
+
+.error {
+    margin: 0;
+    color: #a32042;
+    font-size: 13px;
+}
